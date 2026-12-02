@@ -1,0 +1,12 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><title>Privacy Mask 설정</title></head><body class="options">
+<header><div class="logo">PM</div><div><h1>Privacy Mask — 설정</h1><p>마스킹 제외 사이트 및 공식 지명 목록 관리</p></div></header>
+<p>아래에는 마스킹하지 않을 사이트의 도메인을 한 줄에 하나씩 입력하세요. 예: <code>example.com</code></p>
+<label for="sites">제외 도메인</label><textarea id="sites" rows="9" spellcheck="false" placeholder="example.com"></textarea>
+<div class="buttons"><button id="save">저장</button><button id="reset" class="secondary">기본 설정 복원</button></div>
+<p id="status" role="status"></p><p class="note">브라우저 텍스트 노드에만 적용됩니다. 이미지, PDF 뷰어, canvas, iframe 내부 텍스트는 가리지 않습니다. 비밀번호 및 입력 필드는 변경하지 않습니다.</p>
+<section id="region-import"><h2>공식 법정동 지명 목록 (기본 내장)</h2>
+<p>첨부받은 법정동 코드 전체자료의 존재 지역명 10,899개가 이미 내장되어 있습니다. 파일을 추가로 가져올 수도 있으며 외부로 전송하지 않습니다.</p>
+<input id="regions-file" type="file" accept=".txt,.csv,.tsv,text/plain,text/csv" />
+<div class="buttons"><button id="import-regions" type="button">지역명 목록 가져오기</button><button id="clear-regions" type="button" class="secondary">추가 목록 제거</button></div>
+<p id="region-status" role="status"></p>
+<p class="note">동명이인 지명·일반 단어를 오탐할 수 있습니다. 법정동과 행정동은 별도 목록이며, 공식 코드에 없는 도로명·건물명까지 완전 마스킹되지는 않습니다.</p></section><script src="options.js"></script></body></html>

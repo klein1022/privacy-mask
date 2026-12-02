@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><title>Privacy Mask</title></head>
+<body class="popup">
+<header><div class="logo">PM</div><div><h1>Privacy Mask <span class="version">1.0.0</span></h1><p>검색 화면 개인정보 마스킹</p></div></header>
+<section class="primary-settings" aria-label="기본 설정">
+  <label class="line" for="enabled"><span>마스킹 사용</span><input id="enabled" type="checkbox"></label>
+  <label class="line" for="site"><span>현재 사이트 제외</span><input id="site" type="checkbox"></label>
+  <label class="line" for="mode"><span>마스킹 방식</span><select id="mode"><option value="partial">부분 마스킹</option><option value="full">완전 마스킹</option></select></label>
+</section>
+<div id="groups"></div>
+<button id="options" type="button">세부 설정 · 제외 사이트 · 지명 목록</button>
+<p id="status" role="status" aria-live="polite"></p>
+<p class="note">표시 내용만 숨깁니다. 검색엔진의 위치 추정이나 정보 수집은 차단하지 않습니다.</p>
+<script src="popup.js"></script>
+</body></html>
